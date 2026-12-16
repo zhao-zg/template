@@ -6,6 +6,7 @@
   "runtime": "js",
   "api": 1,
   "adult": false,
+  "category": "drama",
   "hosts": [],
   "capabilities": ["search"],
   "allowEmptyCatalog": true
