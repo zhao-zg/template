@@ -8,6 +8,6 @@ on:
 
 jobs:
   module:
-    uses: guoapp-modules/.github/.github/workflows/module.yml@main
+    uses: zhao-zg/.github/.github/workflows/module.yml@main
     permissions:
       contents: write

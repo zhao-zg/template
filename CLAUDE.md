@@ -6,7 +6,7 @@
 - 不写压缩或混淆过的代码，单行不超过 1000 个字符，CI 会拒绝。
 - 剧和分集的 ID 会写进用户的追剧、记录和下载，发布后不能改格式。
 - 发版：改 `manifest.json` 的 `version`，打 `v<版本号>` 标签推送，CI 发布 Release。
-- 本机校验：`python3 <guoapp-modules/.github 仓库>/scripts/check_module.py . --repo <仓库名>`。
+- 本机校验：`python3 <zhao-zg/.github 仓库>/scripts/check_module.py . --repo <仓库名>`。
 
 ## 站点访问规定
 
